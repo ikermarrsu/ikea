@@ -1,0 +1,99 @@
+.habitaciones{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+h1{
+    margin-bottom: 3%;
+}
+
+.caja{
+    width: 31%;
+    margin-bottom: 5%;
+}
+
+.caja img{
+    width: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.caja p{
+    font-size: 14px;
+    color: #484848;
+    margin-bottom: 5%;
+}
+
+.etiqueta{
+    padding: 2% 3%;
+    text-decoration: none;
+    background-color: gainsboro;
+    border-radius: 100px;
+    font-size: smaller;
+    margin-bottom: 1%;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.etiqueta:hover{
+    background-color: #c2c2c2;
+}
+
+.varias-etiquetas{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2%;
+}
+
+#cargar{
+    display: flex;
+    justify-content: center;
+    margin: 2%;
+}
+
+#cargar a{
+    padding: 1%;
+    text-decoration: none;
+    color: black;
+    border-radius: 100px;
+    font-weight: bold;
+    border: 2px solid black;
+}
+
+#cargar a:hover{
+    border: 3px solid black;
+}
+
+/*RESPONSIVE*/
+
+@media (min-width: 851px) and (max-width: 1300px){
+
+
+.caja{
+    width: 48%;
+    margin-bottom: 10%;
+}
+
+#cargar a{
+    margin: 5%;
+    padding: 2.5%;
+}
+}
+
+@media (max-width: 850px) {
+.caja{
+    width: 100%;
+}
+
+.habitaciones{
+    gap: 50px;
+}
+
+#cargar a{
+    margin: 5%;
+    padding: 2.5%;
+}
+}

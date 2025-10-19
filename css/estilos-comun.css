@@ -1,0 +1,248 @@
+*{
+    font-family: Noto Sans, Arial, Helvetica, sans-serif;
+}
+body{
+    margin: 0%;
+}
+
+#contenido{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 2% 0% 1.5%;
+}
+
+header a{
+    order: 1;
+    width: 10%;
+}
+
+
+a img{
+    width: 100%;
+}
+
+#buscador{
+    display: flex;
+    align-items: center;
+    background-color:gainsboro;
+    padding: 0.5% 1% 0.5% 1%;
+    color: #484848;
+    border-radius: 50px;
+    width: 70%;
+    cursor: text;
+    order: 2;
+}
+
+#buscador span{
+    color: #2c2c2c;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    order: 3;
+    width: 15%;
+}
+
+nav .iconos{
+    border-radius: 100%;
+    padding: 4%;
+    cursor: pointer;
+    aspect-ratio: 1/1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav .iconos:hover{
+    background-color: gainsboro;
+}
+
+#hamburguesa{
+    order: 4;
+    display: none;
+}
+
+#hamburguesa a{
+    color: black;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+#cabecera{
+    margin-bottom: 1%;
+}
+
+#cabecera ul{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    margin-left: 0%;
+}
+
+#cabecera li{
+    margin: 0% 3%;
+}
+
+.flecha{
+    display: none;
+}
+
+.grupo{
+    display: flex;
+    gap: 10%;
+}
+
+#cabecera .actual{
+    color: #2c2c2c;
+}
+
+#cabecera a{
+    text-decoration: none;
+    color: #767676;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    text-align: center;
+}
+
+#cabecera a:hover{
+    color: black;
+}
+
+
+footer{
+    display: flex;
+    background-color: #243241;
+    padding: 2% 10%;
+    justify-content: space-between;
+    color: white;
+    align-items: center;
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
+/*Responsive*/
+
+@media (min-width: 851px) and (max-width: 1300px){
+    #cabecera{
+        display: none;
+    }
+    
+    #cabecera ul{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    #cabecera ul li{
+        width: 90%;
+    }
+
+    #cabecera a{
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .flecha{
+        display: flex;
+    }
+    
+    #hamburguesa{
+        display: flex;
+        align-items: center;
+    }
+
+    header a{
+    width: 10%;
+    }
+
+    #buscador{
+    width: 60%;
+    }
+
+    nav {
+    width: 25%;
+    }
+}
+
+
+@media (max-width: 850px) {
+    
+    #cabecera{
+        display: none;
+    }
+    
+    #cabecera ul{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    #cabecera ul li{
+        width: 90%;
+    }
+
+    #cabecera a{
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .flecha{
+        display: flex;
+    }
+    
+    #hamburguesa{
+        display: flex;
+        align-items: center;
+    }
+
+    header{
+        flex-wrap: wrap;
+        margin-top: 5%;
+    }
+
+    header a{
+    width: 20%;
+    order: 1;
+    }
+
+    #buscador{
+    order: 3;
+    width: 100%;
+    padding: 2% 3%;
+    margin-top: 2%;
+    }
+
+    nav {
+    width: 45%;
+    order: 2;
+    }
+
+    footer{
+        flex-direction: column;
+        padding: 5% 10%;
+    }
+    footer p{
+        margin: 0%;
+        margin-top: 5%;
+    }
+}

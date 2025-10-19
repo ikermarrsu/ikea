@@ -1,0 +1,188 @@
+#galeria{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+#galeria img{
+    border-radius: 20px;
+}
+
+#galeriaGrande{
+    width: 48%;
+}
+
+#imagenGrande{
+    width: 100%;
+}
+
+.columas{
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.columas img{
+    width: 100%;
+}
+
+#caja-columna{
+    background-color: #F5D33E;
+    padding: 2% 6%;
+    border-radius: 20px;
+    height: 60%;
+}
+
+#caja-columna a{
+    color: black;
+}
+
+#cuadro{
+    background-color: #243241;
+    margin: 2% 0%;
+    padding: 3%;
+    color: white;
+    border-radius: 20px;
+}
+
+#boton-cuadro{
+    padding: 1%;
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    border-radius: 100px;
+    font-size: smaller;
+    font-weight: bold;
+}
+
+#boton-cuadro:hover{
+    opacity: 0.9;
+}
+
+#cuadro span{
+    font-size: 48px;   
+}
+
+#cuadro h2{
+    font-weight: lighter;
+    margin-bottom: 2%;
+}
+
+#contenedor{
+    display: flex;
+    justify-content: space-between;
+}
+
+#contenedor p{
+    color: #484848;
+    width: 70%;
+}
+
+#contenedorBoton{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 30%;
+}
+
+#boton{
+    border: 2px solid black;
+    padding: 6%;
+    text-decoration: none;
+    text-align: center;
+    color: black;
+    border-radius: 100px;
+    font-size: smaller;
+    font-weight: bold;
+}
+
+#boton:hover{
+    border: 3px solid black;
+}
+
+#galeriapequeña{
+    display: flex;
+    justify-content: space-between;
+    margin: 2% 0%; 
+}
+
+#galeriapequeña img{
+    width: 49%;
+    border-radius: 20px;
+}
+
+
+/*Responsive*/
+
+@media (min-width: 851px) and (max-width: 1300px){
+
+#galeria{
+    flex-wrap: wrap;
+}
+
+#galeriaGrande{
+    width: 100%;
+}
+
+.columas{
+    margin: 20px 0px;
+    width: 48%;
+    gap: 20px;
+}
+
+}
+
+@media (max-width: 850px){
+#galeria{
+    margin-top: 2%;
+    flex-wrap: wrap;
+}
+
+#galeriaGrande{
+    width: 100%;
+}
+
+.columas{
+    margin: 20px 0px;
+    width: 48%;
+    gap: 20px;
+}
+
+#cuadro{
+    padding: 5%;
+}
+
+#caja-columna{
+    padding: 5%;
+}
+
+#contenedor{
+    flex-direction: column;
+}
+
+#contenedor p{
+    width: 100%;
+}
+
+#bonitos{
+    margin-bottom: 0%;
+}
+
+
+#contenedorBoton{
+    justify-content: flex-start;
+}
+
+
+#galeriapequeña{
+    flex-direction: column;
+    gap: 20px;
+    margin: 10% 0%;
+}
+
+#galeriapequeña img{
+    width: 100%;
+}
+
+}

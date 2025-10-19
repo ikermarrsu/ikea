@@ -1,0 +1,126 @@
+#encabezado{
+    color: #484848;
+    width: 70%;
+}
+
+#botones{
+    display: flex;
+    align-items: center;
+    gap: 2%;
+}
+
+#botones a{
+    padding: 1%;
+    text-decoration: none;
+    color: #333333;
+    border-radius: 100px;
+    font-weight: bold;
+    border: 2px solid #333333;
+    text-align: center;
+}
+
+#botones a:hover{
+    background-color: #333333;
+    color: white;
+    transition: 0.5s;
+}
+
+.filtros-grande{
+    display: flex;
+}
+
+#filtro-pequeño{
+    display: none;
+}
+
+
+#separador{
+    margin: 3% 0%;
+}
+
+.contenedor{
+    display: flex;
+    margin-bottom: 3%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+h4{
+    color: #484848;
+    padding-bottom: 5%;
+}
+
+.caja-catalogos{
+    width: 22%;
+    margin-bottom: 4%;
+}
+
+.caja-catalogos img{
+    width: 100%;
+    border: 1px solid gainsboro;
+}
+
+.caja-catalogos img:hover{
+    opacity: 70%;
+    transition: 0.5s;
+}
+
+#invisible{
+    display: none;
+}
+
+.descargar{
+    padding: 5%;
+    text-decoration: none;
+    color: #333333;
+    border-radius: 100px;
+    font-weight: bold;
+    font-size: small;
+    border: 2px solid #333333;
+}
+
+.descargar:hover{
+    border: 3px solid #333333;
+}
+
+/*RESPONSIVE*/
+
+@media (min-width: 851px) and (max-width: 1300px){
+#encabezado{
+    width: 100%;
+}
+
+.caja-catalogos{
+    width: 30%;
+    margin-bottom: 10%;
+}
+
+#invisible{
+    display: flex;
+    visibility: hidden;
+}
+}
+
+@media (max-width: 850px) {
+#encabezado{
+    width: 100%;
+}
+
+.caja-catalogos{
+    width: 48%;
+    margin-bottom: 20%;
+}
+
+#botones a{
+    padding: 2%;
+}
+
+.filtros-grande{
+    display: none;
+}
+
+#filtro-pequeño{
+    display: flex;
+}
+
+}

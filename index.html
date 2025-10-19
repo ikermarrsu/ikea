@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IKEA</title>
+        <link rel="shortcut icon" href="img/IKEA_logo.svg" type="image/x-icon"> <!--favicon-->
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" /><!--iconos-->
+        <link rel="preconnect" href="https://fonts.googleapis.com"><!--Tipografía-->
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/estilos-comun.css"><!--CSS-->
+        <link rel="stylesheet" href="css/estilos-index.css">
+    </head>
+    <body>
+        <div id="contenido">
+            <header>
+                <a href="#">
+                    <img src="img/logo.png">
+                </a>
+                <div id="buscador">
+                    <span class="material-symbols-outlined">
+                        search
+                    </span>
+                </div>
+                <nav>
+                    <span class="material-symbols-outlined iconos">
+                        local_shipping
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        person
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        favorite
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        shopping_basket
+                    </span>
+                    <!--Hamburguesa-->
+                    <div id="hamburguesa">
+                        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                            <span class="material-symbols-outlined">
+                                menu
+                            </span>
+                        </a>
+                    </div>
+                </nav>
+            </header>
+            <div id="cabecera">
+                <ul>
+                    <li>
+                        <a href="html/productos.html">
+                            <div class="grupo">
+                                <span class="material-symbols-outlined">
+                                    scene
+                                </span>
+                                Productos
+                            </div>
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="html/habitaciones.html">
+                            <div class="grupo">
+                                <span class="material-symbols-outlined">
+                                    home
+                                </span>
+                                Habitaciones
+                            </div>
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="html/catalogos.html">
+                            Catálogos online
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/new-items" target="_blank">
+                            Novedades
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/inspirations" target="_blank">
+                            Ideas e inspiración
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/ofertas" target="_blank">
+                            Precios especiales
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+                <hr>
+            </div>
+            <!--contenido-->
+            <div id="galeria">
+                <div id="galeriaGrande">
+                    <img src="img/cama.jpeg" id="imagenGrande">
+                </div>
+                <div class="columas">
+                    <img src="img/cortina.jpeg">
+                    <div id="caja-columna">
+                        <h3>Abre la puerta a los días bonitos</h3>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/abre-la-puerta-a-los-dias-bonitos" target="_blank">
+                            <span class="material-symbols-outlined">
+                                arrow_circle_right
+                            </span>
+                        </a>
+                    </div>
+                </div>
+                <div class="columas">
+                    <img src="img/cojin.jpeg">
+                    <img src="img/jarron.jpeg" alt="">
+                </div>
+            </div>
+            <div id="cuadro">
+                <span class="material-symbols-outlined">
+                    shopping_basket
+                </span>
+                <h1>
+                    Financia tu cocina hasta en 48 meses sin intereses T.A.E. 0%* con IKEA Family
+                </h1>
+                <h2>
+                    Solo hasta el 30 de junio, con tu tarjeta IKEA Family Mastercard
+                </h2>
+                <a href="https://www.islas.ikea.es/grancanaria/es/financiacion" id="boton-cuadro" target="_blank">
+                    *Ver condiciones
+                </a>
+            </div>
+            <h2 id="bonitos">Abre la puerta a los días bonitos</h2>
+            <div id="contenedor">
+                <p>
+                    Deja que la luz de la primavera llene tu casa de colores nuevos, detalles vibrantes y alegres estampados. Ahora, en IKEA, renovar cada rincón de tu casa es más fácil y asequible que nunca.
+                </p>
+                <div id="contenedorBoton">
+                    <a href="https://www.islas.ikea.es/grancanaria/es/abre-la-puerta-a-los-dias-bonitos" id="boton" target="_blank">Más inspiración</a>
+                </div>
+            </div>
+            <div id="galeriapequeña">
+                <img src="img/galeriaPequeña1.jpeg">
+                <img src="img/galeriaPequeña2.jpeg">
+            </div>
+        </div>
+        <footer>
+            <a href="https://www.islas.ikea.es/grancanaria/es" target="_blank">
+                &copy; Inter IKEA Systems B.V. 1999-2025
+            </a>
+            <p>Iker Marrero Suárez – 1º Gráfica Interactiva</p>
+        </footer>
+        <!--Script-->
+        <script>
+            function myFunction() {
+                var x = document.getElementById("cabecera");
+                if (x.style.display === "block") {
+                    x.style.display = "none";
+                } else {
+                    x.style.display = "block";
+                }
+            }
+        </script>
+    </body>
+</html>

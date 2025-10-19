@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IKEA - Habitaciones</title>
+        <link rel="shortcut icon" href="../img/IKEA_logo.svg" type="image/x-icon"> <!--favicon-->
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" /><!--iconos-->
+        <link rel="preconnect" href="https://fonts.googleapis.com"><!--Tipografía-->
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../css/estilos-comun.css"><!--CSS-->
+        <link rel="stylesheet" href="../css/estilos-habitaciones.css">
+    </head>
+    <body>
+        <div id="contenido">
+            <header>
+                <a href="../index.html">
+                    <img src="../img/logo.png">
+                </a>
+                <div id="buscador">
+                    <span class="material-symbols-outlined">
+                        search
+                    </span>
+                </div>
+                <nav>
+                    <span class="material-symbols-outlined iconos">
+                        local_shipping
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        person
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        favorite
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        shopping_basket
+                    </span>
+                    <!--Hamburguesa-->
+                    <div id="hamburguesa">
+                        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                            <span class="material-symbols-outlined">
+                                menu
+                            </span>
+                        </a>
+                    </div>
+                </nav>
+            </header>
+            <div id="cabecera">
+                <ul>
+                    <li>
+                        <a href="productos.html">
+                            <div class="grupo">
+                                <span class="material-symbols-outlined">
+                                    scene
+                                </span>
+                                Productos
+                            </div>
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="actual">
+                            <div class="grupo">
+                                <span class="material-symbols-outlined">
+                                    home
+                                </span>
+                                Habitaciones
+                            </div>
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="catalogos.html">
+                            Catálogos online
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/new-items" target="_blank">
+                            Novedades
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/inspirations" target="_blank">
+                            Ideas e inspiración
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/ofertas" target="_blank">
+                            Precios especiales
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+                <hr>
+            </div>
+            <!--contenido-->
+            <h1>
+                Ideas e inspiración
+            </h1>
+            <div class="habitaciones">
+                <div class="caja">
+                    <img src="../img/2estilos.jpeg">
+                    <h2>
+                        Un dormitorio, dos estilos
+                    </h2>
+                    <p>
+                        Dos espacios iguales, pero muy distintos. Echa un vistazo y descubre cómo estas habitaciones de estudiantes cambian por completo gracias a algunos muebles modernos y vesátiles que marcan la diferencia. El escritorio KALLAX, por ejemplo, encaja a la perfección en ambos estilos, solo tienes que darle un toque de color, añadir unos organizadores y elegir una iluminación personal que te haga sentir a gusto para estudiar y relajarte.
+                    </p>
+                    <span class="etiqueta">
+                        Dormitorio
+                    </span>
+                </div>
+                <div class="caja">
+                    <img src="../img/tranquilo.jpeg">
+                    <h2>
+                        Crea un dormitorio tranquilo para los peques de la casa
+                    </h2>
+                    <p>
+                        La calidez es un estilo y una temperatura. La decoración y los colores suaves de esta habitación transmiten una sensación de pertenencia a todos los miembros de la familia, incluidos los peluches. Todos tienen su propio espacio, como un cubículo privado, pero todos están conectados tanto en estilo como en función. Un refugio seguro en un mundo ajetreado.
+                    </p>
+                    <span class="etiqueta">
+                        Habitación juvenil e infantil
+                    </span>
+                </div>
+                <div class="caja">
+                    <img src="../img/divertidas.jpeg">
+                    <h2>
+                        Ideas de habitaciones divertidas para niños con estilo propio
+                    </h2>
+                    <p>
+                        Dos espacios iguales, pero muy distintos. Echa un vistazo y descubre cómo estas habitaciones de estudiantes cambian por completo gracias a algunos muebles modernos y vesátiles que marcan la diferencia. El escritorio KALLAX, por ejemplo, encaja a la perfección en ambos estilos, solo tienes que darle un toque de color, añadir unos organizadores y elegir una iluminación personal que te haga sentir a gusto para estudiar y relajarte.
+                    </p>
+                    <div class="varias-etiquetas">
+                        <span class="etiqueta">
+                            Habitación juvenil e infantil
+                        </span>
+                        <span class="etiqueta">
+                            Cuando la casa se llena
+                        </span>
+                    </div>
+                </div>
+                <div class="caja">
+                    <img src="../img/bebes.jpeg">
+                    <h2>
+                        Regalos para bebés y padres primerizos
+                    </h2>
+                    <p>
+                        No hay nada más bonito que la ilusión de ver cómo tu bebé descubre poco a poco el mundo que lo rodea. En IKEA tenemos un montón de ideas de regalo prácticas y divertidas para que los más pequeños de la casa aprendan y sonrían mientras tú disfrutas de sus primeros días. ¿Empezamos?
+                    </p>
+                    <span class="etiqueta">
+                        Habitación juvenil e infantil
+                    </span>
+                </div>
+                <div class="caja">
+                    <img src="../img/cuarto.jpeg">
+                    <h2>
+                        Bienvenido, el mundo te espera. El cuarto de tu bebé
+                    </h2>
+                    <p>
+                        Pronto tu bebé llegará a casa...¡y con él toda la ilusión del mundo! Ahora para ti es fundamental saber que se sentirá protegido en el entorno que le has preparado con tiempo, dedicación y mucho cariño. Por eso, queremos contribuir a planificar este momento tan esencial para la familia.
+                    </p>
+                    <span class="etiqueta">
+                        Habitación juvenil e infantil
+                    </span>
+                </div>
+                <div class="caja">
+                    <img src="../img/infancia.jpeg">
+                    <h2>
+                        Un futuro sostenible desde la infancia
+                    </h2>
+                    <p>
+                        Crear un entorno sostenible en las habitaciones infantiles no solo es beneficioso para el planeta, sino también para el bienestar de tus pequeños. En IKEA, nos comprometemos a diseñar soluciones innovadoras que acompañen el crecimiento de tus hijos.
+                    </p>
+                    <span class="etiqueta">
+                        Habitación juvenil e infantil
+                    </span>
+                </div>
+            </div>
+            <div id="cargar">
+                <a href="https://www.islas.ikea.es/grancanaria/es/rooms/ikea-y-los-ninos" target="_blank">
+                    Cargar más
+                </a>
+            </div>
+        </div>
+        <footer>
+            <a href="https://www.islas.ikea.es/grancanaria/es" target="_blank">
+                &copy; Inter IKEA Systems B.V. 1999-2025
+            </a>
+            <p>Iker Marrero Suárez – 1º Gráfica Interactiva</p>
+        </footer>
+        <!--Script-->
+        <script>
+            function myFunction() {
+                var x = document.getElementById("cabecera");
+                if (x.style.display === "block") {
+                    x.style.display = "none";
+                } else {
+                    x.style.display = "block";
+                }
+            }
+        </script>
+    </body>
+</html>

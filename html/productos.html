@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IKEA - Productos</title>
+        <link rel="shortcut icon" href="../img/IKEA_logo.svg" type="image/x-icon"> <!--favicon-->
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" /><!--iconos-->
+        <link rel="preconnect" href="https://fonts.googleapis.com"><!--Tipografía-->
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../css/estilos-comun.css"><!--CSS-->
+        <link rel="stylesheet" href="../css/estilos-productos.css">
+    </head>
+    <body>
+        <div id="contenido">
+            <header>
+                <a href="../index.html">
+                    <img src="../img/logo.png">
+                </a>
+                <div id="buscador">
+                    <span class="material-symbols-outlined">
+                        search
+                    </span>
+                </div>
+                <nav>
+                    <span class="material-symbols-outlined iconos">
+                        local_shipping
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        person
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        favorite
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        shopping_basket
+                    </span>
+                    <!--Hamburguesa-->
+                    <div id="hamburguesa">
+                        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                            <span class="material-symbols-outlined">
+                                menu
+                            </span>
+                        </a>
+                    </div>
+                </nav>
+            </header>
+            <div id="cabecera">
+                <ul>
+                    <li>
+                        <a href="#" class="actual">
+                            <div class="grupo">
+                                <span class="material-symbols-outlined">
+                                    scene
+                                </span>
+                                Productos
+                            </div>
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="habitaciones.html">
+                            <div class="grupo">
+                                <span class="material-symbols-outlined">
+                                    home
+                                </span>
+                                Habitaciones
+                            </div>
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="catalogos.html">
+                            Catálogos online
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/new-items" target="_blank">
+                            Novedades
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/inspirations" target="_blank">
+                            Ideas e inspiración
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/ofertas" target="_blank">
+                            Precios especiales
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+                <hr>
+            </div>
+            <!--contenido-->
+            <div id="filtros">
+                <ul>
+                    <div id="filtros-pequeños">
+                        <li class="filtro-pequeño">
+                            Ordernar por: &nbsp
+                            <span class="material-symbols-outlined">
+                            keyboard_arrow_down
+                            </span>
+                        </li>
+                        <li class="filtro-pequeño">
+                            Filtros &nbsp
+                            <span class="material-symbols-outlined">
+                                tune
+                            </span>
+                        </li>
+                    </div>
+                    <li class="filtro-grande">
+                        Ordernar por: Recomendado &nbsp
+                        <span class="material-symbols-outlined">
+                        keyboard_arrow_down
+                        </span>
+                    </li>
+                    <li class="filtro-grande">
+                        Precio &nbsp
+                        <span class="material-symbols-outlined">
+                        keyboard_arrow_down
+                        </span>
+                    </li>
+                    <li class="filtro-grande">
+                        Serie &nbsp
+                        <span class="material-symbols-outlined">
+                        keyboard_arrow_down
+                        </span>
+                    </li>
+                    <li class="filtro-grande">
+                        Color &nbsp
+                        <span class="material-symbols-outlined">
+                        keyboard_arrow_down
+                        </span>
+                    </li>
+                    <li class="filtro-grande">
+                        Tamaño &nbsp
+                        <span class="material-symbols-outlined">
+                        keyboard_arrow_down
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div id="checkboxes">
+                <div class="fila">
+                    <input type="checkbox" id="novedad" name="novedad" value="novedad">
+                    <label for="novedad">Novedad</label>
+                </div>
+                <div class="fila">
+                    <input type="checkbox" id="ofertas" name="ofertas" value="ofertas">
+                    <label for="ofertas">Ofertas</label>
+                </div>
+                <div class="fila">
+                    <input type="checkbox" id="bajado" name="bajado" value="bajado">
+                    <label for="bajado">Hemos bajado el precio</label>
+                </div>
+                <div class="fila">
+                    <input type="checkbox" id="paqueteria" name="paqueteria" value="paqueteria">
+                    <label for="paqueteria">Entrega por paquetería</label>
+                </div>
+            </div>
+            <div id="articulos">
+                <div class="tarjeta">
+                    <img src="../img/KLIPPAN.jpeg">
+                    <h3>KLIPPAN</h3>
+                    <h4>Sofá 2 plazas, Vissle verde</h4>
+                    <h2>299€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/LINANAS.jpeg">
+                    <h3>LINANÄS</h3>
+                    <h4>Sofá 3 plazas, Vissle gris oscuro</h4>
+                    <h2>299€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/BACKSALEN.jpeg">
+                    <h3>BACKSÄLEN</h3>
+                    <h4>Sofá 2 plazas, Katorp natural</h4>
+                    <h2>340€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/BACKSALEN-blanco.jpeg">
+                    <h3>BACKSÄLEN</h3>
+                    <h4>Sofá 2 plazas, Blekinge blanco</h4>
+                    <h2>340€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/EKTORP.jpeg">
+                    <h3>EKTORP</h3>
+                    <h4>Sofá 2 plazas, Hakebo gris oscuro</h4>
+                    <h2>349€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/EKTORP-verde.jpeg">
+                    <h3>EKTORP</h3>
+                    <h4>Sofá 2 plazas, Hakebo verde grisáceo</h4>
+                    <h2>349€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/KLIPPAN-azul.jpeg">
+                    <h3>KLIPPAN</h3>
+                    <h4>Sofá 2 plazas, Långban azul vivo</h4>
+                    <h2>349€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/KLIPPAN-amarillo.jpeg">
+                    <h3>KLIPPAN</h3>
+                    <h4>Sofá 2 plazas, Långban amarillo vivo</h4>
+                    <h2>349€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/KLIPPAN-rojo.jpeg">
+                    <h3>PÄRUP</h3>
+                    <h4>Sofá 2 plazas, Långban rojo vivo</h4>
+                    <h2>349€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/PARUP.jpeg">
+                    <h3>PÄRUP</h3>
+                    <h4>Sofá 2 plazas, Vissle marrón dorado</h4>
+                    <h2>349€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/PARUP-gris.jpeg">
+                    <h3>PÄRUP</h3>
+                    <h4>Sofá 2 plazas, Vissle gris</h4>
+                    <h2>349€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="../img/BACKSALEN-gris.jpeg">
+                    <h3>BACKSÄLEN</h3>
+                    <h4>Sofá 2 plazas, Hallarp gris</h4>
+                    <h2>350€</h2>
+                    <h5>Más opciones disponibles</h5>
+                    <div class="iconos">
+                        <span class="material-symbols-outlined" id="ojo">
+                            visibility
+                        </span>
+                        <span class="material-symbols-outlined" id="carrito">
+                            add_shopping_cart
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <a href="https://www.islas.ikea.es/grancanaria/es" target="_blank">
+                &copy; Inter IKEA Systems B.V. 1999-2025
+            </a>
+            <p>Iker Marrero Suárez – 1º Gráfica Interactiva</p>
+        </footer>
+        <!--Script-->
+        <script>
+            function myFunction() {
+                var x = document.getElementById("cabecera");
+                if (x.style.display === "block") {
+                    x.style.display = "none";
+                } else {
+                    x.style.display = "block";
+                }
+            }
+        </script>
+    </body>
+</html>

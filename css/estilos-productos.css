@@ -1,0 +1,195 @@
+#filtros{
+    width: 65%;
+}
+
+.filtro-grande{
+    background-color: gainsboro;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0.5% 1%;
+    font-weight: bold;
+    font-size: small;
+    cursor: pointer;
+}
+
+#filtros-pequeños{
+    display: none;
+}
+
+#filtros ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+#checkboxes{
+    display: flex;
+    gap: 3%;
+    margin: 2% 0% 2% 3%;
+}
+
+input[type=checkbox]{
+    width: 24px;
+    height: 24px;
+    border-radius: 50px;
+    accent-color: black;
+}
+
+label{
+    text-wrap: nowrap;
+}
+
+.fila{
+    display: flex;
+    align-items: center;
+}
+
+#articulos{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.tarjeta{
+    width: 21%;
+    margin-bottom: 5%;
+    cursor: pointer;
+}
+
+.tarjeta img{
+    width: 100%;
+}
+
+.tarjeta h3{
+    font-size: 16px;
+    margin: 2% 0%;
+}
+
+.tarjeta h4{
+    font-size: 14px;
+    color: #767676;
+    margin: 2% 0%;
+}
+
+.tarjeta h2{
+    font-size: 24px;
+    margin: 5% 0%;
+}
+
+.tarjeta h5{
+    font-size: 11px;
+    color: #767676;
+    margin: 5% 0%;
+}
+
+.iconos{
+    display: flex;
+    gap: 2%;
+    margin: 5% 0%;
+}
+
+.iconos span{
+    border-radius: 100%;
+    padding: 2.5%;
+    margin-bottom: 1%;
+}
+
+#ojo{
+    border: 1px solid black;
+}
+
+#carrito{
+    background-color: #FFDA1A;
+}
+
+
+/*RESPONSIVE*/
+
+@media (min-width: 851px) and (max-width: 1300px){
+#filtros{
+    width: 100%;
+}
+
+#filtros ul{
+    padding-inline-start: 0px;
+}
+
+.tarjeta{
+    width: 30%; 
+    margin-bottom: 10%;
+}
+
+}
+
+@media (max-width: 850px) {
+
+#filtros{
+    width: 100%;
+}
+
+#filtros ul{
+    padding-inline-start: 0px;
+}
+
+.filtro-grande{
+    display: none !important;
+}
+
+#filtros-pequeños{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.filtro-pequeño {
+    display: flex;
+    align-items: center;
+    background-color: gainsboro;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: small;
+    cursor: pointer;
+    padding: 2%;
+}
+
+#checkboxes{
+    display: none;
+}
+
+#articulos{
+    margin-top: 5%;
+}
+
+.tarjeta{
+    width: 100%;
+    margin-bottom: 20%;
+    border: 2px solid gainsboro;
+    border-radius: 30px;
+    padding: 5%;
+}
+
+.tarjeta img{
+    border-radius: 30px;
+}
+
+.tarjeta h3{
+    font-size: 30px;
+}
+
+.tarjeta h4{
+    font-size: 18px;
+    color: #767676;
+}
+
+.tarjeta h2{
+    font-size: 30px;
+}
+
+.tarjeta h5{
+    font-size: 12px;
+    color: #767676;
+    margin: 5% 0%;
+}
+}

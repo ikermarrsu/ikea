@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IKEA - Catálogos</title>
+        <link rel="shortcut icon" href="../img/IKEA_logo.svg" type="image/x-icon"> <!--favicon-->
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" /><!--iconos-->
+        <link rel="preconnect" href="https://fonts.googleapis.com"><!--Tipografía-->
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../css/estilos-comun.css"><!--CSS-->
+        <link rel="stylesheet" href="../css/estilos-catalogos.css">
+    </head>
+    <body>
+        <div id="contenido">
+            <header>
+                <a href="../index.html">
+                    <img src="../img/logo.png">
+                </a>
+                <div id="buscador">
+                    <span class="material-symbols-outlined">
+                        search
+                    </span>
+                </div>
+                <nav>
+                    <span class="material-symbols-outlined iconos">
+                        local_shipping
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        person
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        favorite
+                    </span>
+                    <span class="material-symbols-outlined iconos">
+                        shopping_basket
+                    </span>
+                    <!--Hamburguesa-->
+                    <div id="hamburguesa">
+                        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                            <span class="material-symbols-outlined">
+                                menu
+                            </span>
+                        </a>
+                    </div>
+                </nav>
+            </header>
+            <div id="cabecera">
+                <ul>
+                    <li>
+                        <a href="productos.html">
+                            <div class="grupo">
+                                <span class="material-symbols-outlined">
+                                    scene
+                                </span>
+                                Productos
+                            </div>
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="habitaciones.html">
+                            <div class="grupo">
+                                <span class="material-symbols-outlined">
+                                    home
+                                </span>
+                                Habitaciones
+                            </div>
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="actual">
+                            Catálogos online
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/new-items" target="_blank">
+                            Novedades
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/inspirations" target="_blank">
+                            Ideas e inspiración
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.islas.ikea.es/grancanaria/es/ofertas" target="_blank">
+                            Precios especiales
+                            <span class="material-symbols-outlined flecha">
+                                chevron_forward
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+                <hr>
+            </div>
+            <!--contenido-->
+            <h1>
+                Bienvenidos a los catálogos de IKEA
+            </h1>
+            <p id="encabezado">
+                Explora nuestros catálogos y encuentra ideas para tu hogar. Cuando algo te enamore, ¡cómpralo con un clic o descárgalo en PDF! La inspiración sueca, siempre a tu alcance.
+            </p>
+            <div id="botones">
+                <a href="#catalogos" class="filtros-grande">
+                    Catálogos
+                </a>
+                <a href="#guias" class="filtros-grande">
+                    Guías de compra
+                </a>
+                <a href="#fika" class="filtros-grande">
+                    Fika magazine
+                </a>
+                <a href="#family" class="filtros-grande">
+                    Revista IKEA Family
+                </a>
+                <a href="#" id="filtro-pequeño">
+                    Filtros &nbsp
+                    <span class="material-symbols-outlined">
+                        tune
+                    </span>
+                </a>
+            </div>
+            <hr id="separador">
+            <h2 id="catalogos">
+                Todos los catálogos
+            </h2>
+            <div class="contenedor">
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/dias-bonitos.jpeg">
+                    </a>
+                    <h4>
+                        Abre la puerta a los días bonitos
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/cocinas.jpeg">
+                    </a>
+                    <h4>
+                        Cocinas
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/dormitorio.jpeg">
+                    </a>
+                    <h4>
+                        Organización en el dormitorio
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/banos.jpeg">
+                    </a>
+                    <h4>
+                        Baños
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <!--Primera fila-->
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/dormitorios.jpeg">
+                    </a>
+                    <h4>
+                        Dormitorios
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/ninos.jpeg">
+                    </a>
+                    <h4>
+                        Niños
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/comedores.jpeg">
+                    </a>
+                    <h4>
+                        Comedores
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/negocio.jpeg">
+                    </a>
+                    <h4>
+                        IKEA para tu negocio
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <!--Segunda fila-->
+                
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/bajos.jpeg">
+                    </a>
+                    <h4>
+                        Precios bajos
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/exterior.jpeg">
+                    </a>
+                    <h4>
+                        Muebles de exterior
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/juguetes.jpeg">
+                    </a>
+                    <h4>
+                        Juguetes
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/accesorios.jpeg">
+                    </a>
+                    <h4>
+                        Accesorios y decoración
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <!--Tercera fila-->
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/salones.jpeg">
+                    </a>
+                    <h4>
+                        Salones
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+            </div>
+            <h2 id="guias">
+                Todas las guías de compra
+            </h2>
+            <div class="contenedor">
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/alfombras.jpeg">
+                    </a>
+                    <h4>
+                        Alfombras
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/almacenaje.jpeg">
+                    </a>
+                    <h4>
+                        Almacenaje infantil
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/secundario.jpeg">
+                    </a>
+                    <h4>
+                        Almacenaje secundario
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/guia-baños.jpeg">
+                    </a>
+                    <h4>
+                        Baños
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <!--Primera fila-->
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/eket.jpeg">
+                    </a>
+                    <h4>
+                        BESTÅ / EKET
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/billy.jpeg">
+                    </a>
+                    <h4>
+                        Billy
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/guia-cocinas.jpeg">
+                    </a>
+                    <h4>
+                        Cocinas
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/confort.jpeg">
+                    </a>
+                    <h4>
+                        Confort
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <div class="caja-catalogos" id="invisible">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/confort.jpeg">
+                    </a>
+                    <h4>
+                        Confort
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+                <!--Segunda fila-->
+            </div>
+            <h2 id="fika">
+                Fika magazine
+            </h2>
+            <div class="contenedor">
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/fika.jpeg">
+                    </a>
+                    <h4>
+                        FIKA Magazine abril - junio
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+            </div>
+            <h2 id="family">
+                IKEA Family Magazine
+            </h2>
+            <div class="contenedor">
+                <div class="caja-catalogos">
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank">
+                        <img src="../img/family.jpeg">
+                    </a>
+                    <h4>
+                        IKEA Family Gran Canaria
+                    </h4>
+                    <a href="https://www.islas.ikea.es/modules/catalogs/?id=3717&page=1" target="_blank" class="descargar">
+                        Descargar
+                    </a>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <a href="https://www.islas.ikea.es/grancanaria/es" target="_blank">
+                &copy; Inter IKEA Systems B.V. 1999-2025
+            </a>
+            <p>Iker Marrero Suárez – 1º Gráfica Interactiva</p>
+        </footer>
+        <!--Script-->
+        <script>
+            function myFunction() {
+                var x = document.getElementById("cabecera");
+                if (x.style.display === "block") {
+                    x.style.display = "none";
+                } else {
+                    x.style.display = "block";
+                }
+            }
+        </script>
+    </body>
+</html>
